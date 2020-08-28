@@ -2,5 +2,3 @@ Welcome to this page that will serve as a test environment for webhooks and azur
 
 
 Testing Webhook
-***
-Testing Webhook
